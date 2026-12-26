@@ -1,18 +1,18 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Keep every coding agent and repository on track: nothing is lost between sessions, and nothing is called done without proof.",
   "homepage": "https://onecrewos.com",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-win-x64.tar.gz",
-      "hash": "de55f8e60de948865193c35089e919364f526206889fdf96fcc66dd1be74046b",
-      "extract_dir": "onecrewos-cli-0.1.3-win-x64"
+      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.4/onecrewos-cli-0.1.4-win-x64.tar.gz",
+      "hash": "0daf170cee851c606177b5b499c0d6f4ca4b67655d13e14d9bf909e783345819",
+      "extract_dir": "onecrewos-cli-0.1.4-win-x64"
     },
     "arm64": {
-      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-win-arm64.tar.gz",
-      "hash": "9736b3960e7abf93b9601f78ae3be50690e5b5c5df20a08fd8884d3e17c024a7",
-      "extract_dir": "onecrewos-cli-0.1.3-win-arm64"
+      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.4/onecrewos-cli-0.1.4-win-arm64.tar.gz",
+      "hash": "432b4bd92f8106df0ce9d5737bcb349d9cfa968abd9364becf2adff7fedb634e",
+      "extract_dir": "onecrewos-cli-0.1.4-win-arm64"
     }
   },
   "bin": "bin\\onecrew.cmd",
