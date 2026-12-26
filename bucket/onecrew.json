@@ -1,0 +1,39 @@
+{
+  "version": "0.1.1",
+  "description": "Keep every coding agent and repository on track: nothing is lost between sessions, and nothing is called done without proof.",
+  "homepage": "https://onecrewos.com",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.1/onecrew-0.1.1-win-x64.tar.gz",
+      "hash": "49592548061144dce41f27b926b8addae011da77ce91394b0c1b15c95d2c0099",
+      "extract_dir": "onecrew-0.1.1-win-x64"
+    },
+    "arm64": {
+      "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.1/onecrew-0.1.1-win-arm64.tar.gz",
+      "hash": "eb6cb95c37d09f93270bb2c512818e2827302aa130a66760fa733d427362a1b6",
+      "extract_dir": "onecrew-0.1.1-win-arm64"
+    }
+  },
+  "bin": "bin\\onecrew.cmd",
+  "checkver": {
+    "url": "https://api.github.com/repos/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases",
+    "jsonpath": "$[0].tag_name",
+    "regex": "v([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v$version/onecrew-$version-win-x64.tar.gz",
+        "extract_dir": "onecrew-$version-win-x64"
+      },
+      "arm64": {
+        "url": "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v$version/onecrew-$version-win-arm64.tar.gz",
+        "extract_dir": "onecrew-$version-win-arm64"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
+    }
+  }
+}
